@@ -1,0 +1,14 @@
+# datasets, encoded tokens, runs and checkpoints
+data/
+artifacts/
+runs/
+*.npy
+*.pt
+!release/model.pt
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/

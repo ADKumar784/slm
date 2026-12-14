@@ -1,0 +1,9 @@
+{
+  "train-tokens": "data/train.npy",
+  "val-tokens": "data/valid.npy",
+  "out": "runs/main",
+  "steps": 5000,
+  "lr": 0.003,
+  "batch-size": 32,
+  "compile": true
+}
